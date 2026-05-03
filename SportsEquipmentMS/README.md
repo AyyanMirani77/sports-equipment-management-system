@@ -2,9 +2,9 @@
 
 **Course:** Software Design & Analysis  
 **Submitted By:**
-- Ibrahim Malik (22P-4953)
-- Ibbad-ur-Rehman (24P-0624)
 - Muhammad Ayyan (24P-0535)
+- Ibbad-ur-Rehman (24P-0624)
+- ibrahim (22p-4953)
 
 ---
 
